@@ -94,7 +94,7 @@ Annex A controls, including
  Deliverable  Document 
 ------
  Vendor Onboarding and Inherent Risk Assessment  [View Document](https://github.com/folaolufunmi/Third-Party-Vendor-Security-Risk-Assessment/blob/main/Meridian%20Health%20Partners%20Vendor%20Onboarding%20Assessment.xlsm) 
- Security Evidence Review  [View Document](.Deliverables02%20Security%20Evidence%20Review.xlsx) 
+ Security Evidence Review  [View Document](https://github.com/folaolufunmi/Third-Party-Vendor-Security-Risk-Assessment/blob/main/Meridian%20Health%20Partners%20Security%20Evidence%20Review.xlsm) 
  Security Control Assessment  [View Document](https://github.com/folaolufunmi/Third-Party-Vendor-Security-Risk-Assessment/blob/main/Meridian%20Health%20Partners%20Security%20Control%20Assessment.xlsx) 
  Third-Party Risk Register  [View Document](https://github.com/folaolufunmi/Third-Party-Vendor-Security-Risk-Assessment/blob/main/Meridian%20Health%20Partners%20Security%20Evidence%20Review.xlsm) 
  Risk Treatment Plan  [View Document](.Deliverables05%20Risk%20Treatment%20Plan.xlsx) 
